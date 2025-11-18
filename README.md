@@ -8,7 +8,7 @@ A beautiful and responsive Flutter expense tracking application with interactive
   
 | | | |
 |:-------------------------:|:-------------------------:|:-------------------------:|
-| <img src="screenshots/Screenshot_20251118_212506.jpg" width="100%" alt="Main Expenses List"/> **Expenses Overview** | <img src="screenshots/Screenshot_20251118_212513.jpg" width="100%" alt="Formatted List"/> **Formatted List View** | <img src="screenshots/Screenshot_20251118_212525.jpg" width="100%" alt="Complete Data"/> **Complete Data Display** |
+| <img src="screenshots/Screenshot_20251118_212506.jpg" width="100%" alt="Main Expenses List"/> **Expenses Overview** | <img src="screenshots/Screenshot_20251118_212513.jpg" width="100%" alt="Formatted List"/> **light mode** | <img src="screenshots/Screenshot_20251118_212525.jpg" width="100%" alt="Complete Data"/> **responsive** |
 | <img src="screenshots/Screenshot_20251118_212531.jpg" width="100%" alt="Add Expense"/> **Add New Expense** | <img src="screenshots/Screenshot_20251118_212548.jpg" width="100%" alt="Date Picker"/> **Date Selection** | |
 
 </div>
